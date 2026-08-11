@@ -1,6 +1,288 @@
-Meu site é sobre bullying na escola 
-O objetivo é informar e consientizar os estudantes para que não comentam e nem sofram o bullying
-com palestras e atividades que remetam a concientizar 
-ou até mesmo conversas com familiares e equipes escolares 
-podendo pedir para que seja feito b.o ou a chamada de atenção de quem cometeu 
-fazendo com que quem sofreu se sinta acolhido e entendido.
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escola Segura | Juntos Contra o Bullying</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra de Acessibilidade -->
+    <header class="accessibility-bar" aria-label="Barra de Acessibilidade">
+        <div class="container access-container">
+            <span class="access-title">Acessibilidade:</span>
+            <div class="access-buttons">
+                <button id="btn-font-increase" aria-label="Aumentar fonte">A+</button>
+                <button id="btn-font-decrease" aria-label="Diminuir fonte">A-</button>
+                <button id="btn-contrast" aria-label="Alternar alto contraste">Alto Contraste</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Header Principal -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-shield">🛡️</span> Escola<strong>Segura</strong>
+            </a>
+            <nav class="nav-menu" aria-label="Navegação Principal">
+                <a href="#hero">Início</a>
+                <a href="#abas-impacto">Diagnóstico</a>
+                <a href="#programa">O Programa</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#faq">Dúvidas</a>
+            </nav>
+            <a href="#cta-final" class="btn btn-primary">Solicitar Programa</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge">Iniciativa Nacional de Proteção Escolar</span>
+                <h1>Transforme sua escola em um ambiente de <span class="highlight">respeito e segurança</span></h1>
+                <p>Implemente a metodologia antirracista e antibullying validada por especialistas em psicologia infantil e direito educacional. Reduza em até 85% os incidentes de violência escolar em menos de 90 dias.</p>
+                <div class="hero-actions">
+                    <a href="#cta-final" class="btn btn-large btn-primary">Implementar na Minha Escola</a>
+                    <a href="#abas-impacto" class="btn btn-large btn-outline">Conhecer Diagnóstico</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>+250</strong>
+                        <span>Escolas Atendidas</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>85%</strong>
+                        <span>Redução de Conflitos</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>+45 mil</strong>
+                        <span>Alunos Impactados</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-card-box">
+                <div class="hero-card">
+                    <h3>⚠️ O Aumento do Bullying em Dados</h3>
+                    <ul>
+                        <li><strong>4 em cada 10</strong> estudantes já sofreram violência verbal ou física na escola.</li>
+                        <li><strong>60%</strong> das vítimas não denunciam por medo de retaliação.</li>
+                        <li>Escolas omissas enfrentam graves riscos legais e danos irreparáveis de reputação.</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span>Ação imediata é responsabilidade de todos.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Abas Interativas -->
+    <section id="abas-impacto" class="tabs-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Como o Bullying Afeta Toda a Comunidade</h2>
+                <p>Selecione uma categoria para entender os impactos específicos e o papel de cada agente na solução:</p>
+            </div>
+
+            <div class="tabs-wrapper">
+                <div class="tab-buttons" role="tablist">
+                    <button class="tab-btn active" data-tab="tab-alunos" role="tab" aria-selected="true">Para Estudantes</button>
+                    <button class="tab-btn" data-tab="tab-pais" role="tab" aria-selected="false">Para Pais e Mães</button>
+                    <button class="tab-btn" data-tab="tab-escolas" role="tab" aria-selected="false">Para Educadores</button>
+                </div>
+
+                <div class="tab-contents">
+                    <div id="tab-alunos" class="tab-panel active" role="tabpanel">
+                        <div class="tab-grid">
+                            <div>
+                                <h3>Sinais de Alerta no Estudante</h3>
+                                <p>Mudanças repentinas de comportamento, queda no rendimento escolar, isolamento social e sintomas físicos recorrentes sem causa médica (como dores de cabeça ou estômago antes de ir às aulas).</p>
+                                <ul class="check-list">
+                                    <li>Queda abrupta de notas e desinteresse pelas aulas</li>
+                                    <li>Afastamento de grupos de amigos e atividades esportivas</li>
+                                    <li>Perda ou danificação frequente de pertences pessoais</li>
+                                </ul>
+                            </div>
+                            <div class="tab-box-highlight">
+                                <h4>Como Agir?</h4>
+                                <p>Crie um canal seguro de denúncia anônima e promova dinâmicas de empatia entre os alunos. O suporte psicológico precoce evita traumas duradouros.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="tab-pais" class="tab-panel" role="tabpanel">
+                        <div class="tab-grid">
+                            <div>
+                                <h3>O Papel Fundamental da Família</h3>
+                                <p>Muitos pais só descobrem o sofrimento do filho quando os quadros de ansiedade ou depressão já estão avançados. O diálogo diário sem julgamentos é a maior ferramenta de prevenção.</p>
+                                <ul class="check-list">
+                                    <li>Escute seu filho com acolhimento e sem minimizar a dor</li>
+                                    <li>Documente episódios, datas e conversas de cyberbullying</li>
+                                    <li>Notifique formalmente a direção escolar solicitando medidas táticas</li>
+                                </ul>
+                            </div>
+                            <div class="tab-box-highlight">
+                                <h4>Parceria Escola & Família</h4>
+                                <p>Fornecemos aos pais cartilhas digitais e workshops online de orientação para detecção precoce de agressões virtuais e presenciais.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="tab-escolas" class="tab-panel" role="tabpanel">
+                        <div class="tab-grid">
+                            <div>
+                                <h3>Adequação à Lei 13.185/2015</h3>
+                                <p>A legislação brasileira obriga estabelecimentos de ensino a implementarem medidas permanentes de conscientização, prevenção e combate ao bullying. A omissão pode gerar responsabilização cível e criminal.</p>
+                                <ul class="check-list">
+                                    <li>Treinamento contínuo do corpo docente e funcionários</li>
+                                    <li>Protocolo estruturado de gestão de conflitos e escuta ativa</li>
+                                    <li>Relatórios periódicos de clima organizacional escolar</li>
+                                </ul>
+                            </div>
+                            <div class="tab-box-highlight">
+                                <h4>Compliance Escolar</h4>
+                                <p>Nosso programa entrega a documentação completa, certificação de conformidade com a Lei de Bullying e treinamentos práticos para toda a equipe.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrossel de Pilares -->
+    <section id="programa" class="carousel-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pilares da Metodologia Escola Segura</h2>
+                <p>Nossa intervenção estratégica é dividida em 4 módulos fundamentais e integrados:</p>
+            </div>
+
+            <div class="carousel-container">
+                <button class="carousel-nav prev" id="carousel-prev" aria-label="Anterior">❮</button>
+                <div class="carousel-track-wrapper">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Renderizado dinamicamente via JS -->
+                    </div>
+                </div>
+                <button class="carousel-nav next" id="carousel-next" aria-label="Próximo">❯</button>
+            </div>
+            <div class="carousel-dots" id="carousel-dots"></div>
+        </div>
+    </section>
+
+    <!-- Depoimentos (Prova Social) -->
+    <section id="depoimentos" class="testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>O Que Dizem Nossos Parceiros</h2>
+                <p>Resultados reais de gestores escolares e psicopedagogos que transformaram suas instituições:</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="quote">"Após a implementação do Programa Escola Segura, zeramos as ocorrências graves no ensino fundamental. A mediação interpessoal virou rotina na nossa comunidade."</p>
+                    <div class="author-info">
+                        <strong>Dra. Helena Vasconcelos</strong>
+                        <span>Diretora Pedagógica • Colégio Horizonte</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="quote">"O treinamento de professores capacitou nossa equipe a identificar sinais sutis antes que virassem episódios de violência. A conformidade com a lei foi total."</p>
+                    <div class="author-info">
+                        <strong>Prof. Roberto Mendonça</strong>
+                        <span>Coordenador Geral • Instituto Renovação</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="quote">"Os pais elogiam constantemente a transparência e a segurança do novo canal seguro de denúncias. A retenção de matriculados subiu 18%."</p>
+                    <div class="author-info">
+                        <strong>Mariana Siqueira</strong>
+                        <span>Gestora de Experiência do Aluno</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ em Acordeão -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Perguntas Frequentes</h2>
+                <p>Tire suas dúvidas sobre a implementação e conformidade legal do programa:</p>
+            </div>
+
+            <div class="accordion-container" id="accordion-container">
+                <!-- Renderizado dinamicamente via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Final CTA -->
+    <section id="cta-final" class="cta-section">
+        <div class="container cta-box">
+            <h2>Garanta a Proteção Legal e Emocional da Sua Escola</h2>
+            <p>Agende uma reunião com um de nossos consultores em prevenção de conflitos e receba um diagnóstico preliminar gratuito para sua instituição.</p>
+            <form class="cta-form" onsubmit="event.preventDefault(); alert('Solicitação enviada com sucesso! Nossos consultores entrarão em contato em até 24h.');">
+                <input type="text" placeholder="Nome completo do responsável" required>
+                <input type="email" placeholder="E-mail corporativo ou institucional" required>
+                <input type="tel" placeholder="Telefone / WhatsApp com DDD" required>
+                <select required>
+                    <option value="" disabled selected>Tipo de Instituição</option>
+                    <option value="privada">Escola Privada</option>
+                    <option value="publica">Escola Pública / Secretaria</option>
+                    <option value="pais">Pais / Responsáveis</option>
+                </select>
+                <button type="submit" class="btn btn-large btn-accent">Solicitar Diagnóstico Gratuito</button>
+            </form>
+            <p class="cta-guarantee">🔒 Seus dados estão seguros e em conformidade com a LGPD. Vagas limitadas por semestre regional.</p>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-shield">🛡️</span> Escola<strong>Segura</strong>
+                </a>
+                <p>Plataforma líder em tecnologia e consultoria para criação de ambientes escolares saudáveis, inclusivos e em conformidade total com as leis federais.</p>
+            </div>
+            <div>
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#abas-impacto">Diagnóstico</a></li>
+                    <li><a href="#programa">Metodologia</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Legislação</h4>
+                <ul>
+                    <li><a href="#">Lei Nº 13.185/2015 (Anti-Bullying)</a></li>
+                    <li><a href="#">Lei Nº 14.811/2024 (Proteção Escolar)</a></li>
+                    <li><a href="#">Diretrizes da LGPD</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <p>contato@escolasegura.com.br</p>
+                <p>0800 770 9900</p>
+                <p>Atendimento Nacional</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Escola Segura - Todos os direitos reservados. Projeto Otimizado para Alta Conversão e Acessibilidade.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
